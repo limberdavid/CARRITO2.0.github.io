@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>LIMBER Store</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="topbar">
+    <h1>LIMBER <span>Store</span></h1>
+    <div class="cart-icon">
+        🛒 <span id="cartCount">0</span>
+    </div>
+</header>
+
+<main class="container">
+    <section class="products">
+        <h2>Productos Destacados</h2>
+        <div class="products-grid" id="productsGrid"></div>
+    </section>
+
+    <aside class="cart">
+        <h2>Tu Carrito</h2>
+        <div id="cartItems" class="cart-items">
+            <p class="empty">Carrito vacío</p>
+        </div>
+
+        <div class="summary" id="summary" style="display:none">
+            <p>Subtotal: <span id="subtotal">$0</span></p>
+            <p>IVA (16%): <span id="tax">$0</span></p>
+            <p>Envío: <span>$50</span></p>
+            <h3>Total: <span id="total">$0</span></h3>
+            <button id="checkout">Finalizar Compra</button>
+            <button id="clear">Vaciar</button>
+        </div>
+    </aside>
+</main>
+
+<!-- MODAL -->
+<div class="modal" id="modal">
+    <div class="modal-box">
+        <h2>✅ Compra Exitosa</h2>
+        <p>Total pagado:</p>
+        <h3 id="modalTotal"></h3>
+        <button onclick="closeModal()">Cerrar</button>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
